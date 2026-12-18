@@ -1,0 +1,15 @@
+QWidget { background: #141a20; color: #e3e9eb; font: 10pt "Segoe UI"; }
+QLabel#heading { color: #76e1d6; font-weight: 700; letter-spacing: 1.5px; padding: 6px 0; }
+QLabel#area { font: 22pt "Segoe UI"; }
+QLabel#hint, QStatusBar { color: #a1b3bf; }
+QPushButton, QDoubleSpinBox, QSpinBox, QComboBox {
+    background: #222c34; border: 1px solid #384754; padding: 6px 9px; border-radius: 3px;
+}
+QPushButton:hover, QComboBox:hover { border-color: #76e1d6; }
+QPushButton:pressed { background: #365466; }
+QPushButton#play { background: #70dace; color: #101b23; font-weight: bold; }
+QWidget:disabled { color: #748694; }
+QSlider::groove:horizontal { background: #42525e; height: 4px; }
+QSlider::sub-page:horizontal { background: #69cfc6; }
+QSlider::handle:horizontal { background: #d8f6f4; width: 12px; margin: -4px 0; border-radius: 6px; }
+QStatusBar { border-top: 1px solid #33404a; padding: 2px; }
